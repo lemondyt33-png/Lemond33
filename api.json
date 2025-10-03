@@ -2,7 +2,7 @@
      UserId = User.Me.Id.ToString();
     AuthType = (CustomAuthenticationType)255;
     hashtable = new Hashtable();
-    ("token", "dummyToken123456789abcdef");
+    ("token", "dummyToken21a9d64a-6552-4cd2-a481-446461ea499f");
     AuthPostData = hashtable;
     }
   }
